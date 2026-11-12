@@ -2012,19 +2012,19 @@
 <span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;🎮 Successfully joined lobby!&quot;</span><span class="p">)</span>
 
 <span class="hll"><span class="w">        </span><span class="k">var</span><span class="w"> </span><span class="n">call</span><span class="p">:</span><span class="w"> </span><span class="n">DiscordCall</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">client</span><span class="o">.</span><span class="n">start_call_with_audio_callbacks</span><span class="p">(</span>
-</span><span class="w">            </span><span class="n">lobby_id</span><span class="p">,</span>
-<span class="w">            </span><span class="n">_on_audio_received</span><span class="p">,</span>
-<span class="w">            </span><span class="n">_on_audio_captured</span>
-<span class="w">        </span><span class="p">)</span>
-
+</span><span class="hll"><span class="w">            </span><span class="n">lobby_id</span><span class="p">,</span>
+</span><span class="hll"><span class="w">            </span><span class="n">_on_audio_received</span><span class="p">,</span>
+</span><span class="hll"><span class="w">            </span><span class="n">_on_audio_captured</span>
+</span><span class="hll"><span class="w">        </span><span class="p">)</span>
+</span>
 <span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="n">call</span><span class="p">:</span>
 <span class="w">            </span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;🎤 Voice call operation initiated...&quot;</span><span class="p">)</span>
 <span class="w">        </span><span class="k">else</span><span class="p">:</span>
-<span class="hll"><span class="w">            </span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;ℹ️ Already in this voice channel&quot;</span><span class="p">)</span>
-</span><span class="hll"><span class="w">    </span><span class="k">else</span><span class="p">:</span>
-</span><span class="hll"><span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;❌ Failed to join lobby: </span><span class="si">%s</span><span class="s2">&quot;</span><span class="w"> </span><span class="o">%</span><span class="w"> </span><span class="n">result</span><span class="o">.</span><span class="n">error</span><span class="p">())</span>
-</span><span class="hll">
-</span><span class="hll"><span class="k">func</span><span class="w"> </span><span class="n">_on_audio_received</span><span class="p">(</span>
+<span class="w">            </span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;ℹ️ Already in this voice channel&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="k">else</span><span class="p">:</span>
+<span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;❌ Failed to join lobby: </span><span class="si">%s</span><span class="s2">&quot;</span><span class="w"> </span><span class="o">%</span><span class="w"> </span><span class="n">result</span><span class="o">.</span><span class="n">error</span><span class="p">())</span>
+
+<span class="hll"><span class="k">func</span><span class="w"> </span><span class="n">_on_audio_received</span><span class="p">(</span>
 </span><span class="hll"><span class="w">    </span><span class="n">user_id</span><span class="p">:</span><span class="w"> </span><span class="nb nb-Type">int</span><span class="p">,</span>
 </span><span class="hll"><span class="w">    </span><span class="n">data</span><span class="p">:</span><span class="w"> </span><span class="n">DiscordInt16Array</span><span class="p">,</span>
 </span><span class="hll"><span class="w">    </span><span class="n">samples_per_channel</span><span class="p">:</span><span class="w"> </span><span class="nb nb-Type">int</span><span class="p">,</span>
@@ -2041,11 +2041,11 @@
 </span><span class="hll"><span class="k">func</span><span class="w"> </span><span class="n">_on_audio_captured</span><span class="p">(</span>
 </span><span class="hll"><span class="w">    </span><span class="n">data</span><span class="p">:</span><span class="w"> </span><span class="n">DiscordInt16Array</span><span class="p">,</span>
 </span><span class="hll"><span class="w">    </span><span class="n">samples_per_channel</span><span class="p">:</span><span class="w"> </span><span class="nb nb-Type">int</span><span class="p">,</span>
-</span><span class="w">    </span><span class="n">sample_rate</span><span class="p">:</span><span class="w"> </span><span class="nb nb-Type">int</span><span class="p">,</span>
-<span class="w">    </span><span class="n">channels</span><span class="p">:</span><span class="w"> </span><span class="nb nb-Type">int</span>
-<span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="nb nb-Type">void</span><span class="p">:</span>
-<span class="w">    </span><span class="k">pass</span>
-</code></pre></div></td></tr></table></div>
+</span><span class="hll"><span class="w">    </span><span class="n">sample_rate</span><span class="p">:</span><span class="w"> </span><span class="nb nb-Type">int</span><span class="p">,</span>
+</span><span class="hll"><span class="w">    </span><span class="n">channels</span><span class="p">:</span><span class="w"> </span><span class="nb nb-Type">int</span>
+</span><span class="hll"><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="nb nb-Type">void</span><span class="p">:</span>
+</span><span class="hll"><span class="w">    </span><span class="k">pass</span>
+</span></code></pre></div></td></tr></table></div>
 <h2 id="settings">Settings</h2>
 <p>Instead of choosing a default voice settings or making the user adjust, we can import the user voice settings from the Discord client and update whenever it change:  </p>
 <div class="highlight"><table class="highlighttable"><tr><th colspan="2" class="filename"><span class="filename">GDScript</span></th></tr><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>

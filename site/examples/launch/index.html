@@ -1102,6 +1102,34 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Launch Command">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#runtime" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Runtime
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#deep-link" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Deep Link
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1200,18 +1228,25 @@
 <p>It's recommended to do that as soon as possible (e.g. when the game open).</p>
 </div>
 <h2 id="launch-command">Launch Command</h2>
+<p>Give to Discord the command to run to start your game:  </p>
 <div class="highlight"><span class="filename">GDScript</span><pre><span></span><code><span class="k">func</span><span class="w"> </span><span class="n">_ready</span><span class="p">()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="nb nb-Type">void</span><span class="p">:</span>
-<span class="w">    </span><span class="n">client</span><span class="o">.</span><span class="n">register_launch_command</span><span class="p">(</span><span class="n">application_id</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;/the/for/the/game/executable&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">client</span><span class="o">.</span><span class="n">register_launch_command</span><span class="p">(</span><span class="n">application_id</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;/path/for/the/game/executable&quot;</span><span class="p">)</span>
 </code></pre></div>
-<p>We never know where the user will install the executable, so you should use some logic to find out. For example, registering the current path at runtime:  </p>
+<h3 id="runtime">Runtime</h3>
+<p>We never know where the user will install the executable, so you should use some logic to find out. For example, registering the executable path at runtime:  </p>
 <div class="highlight"><span class="filename">GDScript</span><pre><span></span><code><span class="k">func</span><span class="w"> </span><span class="n">_ready</span><span class="p">()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="nb nb-Type">void</span><span class="p">:</span>
-<span class="w">    </span><span class="n">client</span><span class="o">.</span><span class="n">register_launch_command</span><span class="p">(</span><span class="n">application_id</span><span class="p">,</span><span class="w"> </span><span class="n">OS</span><span class="o">.</span><span class="n">get_executable_path</span><span class="p">())</span>
+<span class="w">    </span><span class="n">client</span><span class="o">.</span><span class="n">register_launch_command</span><span class="p">(</span>
+<span class="w">        </span><span class="n">application_id</span><span class="p">,</span>
+<span class="w">        </span><span class="n">ProjectSettings</span><span class="o">.</span><span class="n">globalize_path</span><span class="p">((</span><span class="n">OS</span><span class="o">.</span><span class="n">get_executable_path</span><span class="p">()),</span>
+<span class="w">    </span><span class="p">)</span>
 </code></pre></div>
+<p>In this case, <code>ProjectSettings.globalize_path()</code> is used to convert to the correct OS style path.  </p>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
-<p>During development (inside Godot Editor) the <code>OS.get_executable_path()</code> will result in the Godot path.  </p>
+<p>During development (inside Godot Editor) the <code>OS.get_executable_path()</code> will result in the Godot executable path. Which would make Discord open Godot instead of your game.  </p>
 </div>
-<p>Discord <a href="https://docs.discord.com/developers/discord-social-sdk/development-guides/managing-game-invites#registering-a-launch-command-2">example</a> use <a href="https://en.wikipedia.org/wiki/Mobile_deep_linking">deep link</a> (also knows as custom URI scheme in desktops):  </p>
+<h3 id="deep-link">Deep Link</h3>
+<p>Another option is to use <a href="https://en.wikipedia.org/wiki/Mobile_deep_linking">deep link</a> (also knows as custom URI scheme in desktops):  </p>
 <div class="highlight"><span class="filename">GDScript</span><pre><span></span><code><span class="k">func</span><span class="w"> </span><span class="n">_ready</span><span class="p">()</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="nb nb-Type">void</span><span class="p">:</span>
 <span class="w">    </span><span class="n">client</span><span class="o">.</span><span class="n">register_launch_command</span><span class="p">(</span><span class="n">application_id</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;yourgame://&quot;</span><span class="p">)</span>
 </code></pre></div>
@@ -1224,6 +1259,14 @@
 <ul>
 <li><a href="https://docs.discord.com/developers/discord-social-sdk/development-guides/managing-game-invites#registering-a-launch-command">Registering a Launch Command</a></li>
 </ul>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Is not possible to unregister a command <strong>through the SDK</strong>.   </p>
+<hr />
+<p>In Windows, open <em>Registry Editor</em> and delete the registry at:<br />
+<div class="highlight"><pre><span></span><code>Computer\HKEY_CURRENT_USER\Software\Classes\discord-APPLICATION_ID
+</code></pre></div></p>
+</div>
 
 
 

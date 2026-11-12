@@ -362,7 +362,7 @@ func _on_joined_lobby(result: DiscordClientResult, lobby_id: int) -> void:
 		- ...
 
 ## Audio Processing
-```gdscript title="GDScript" linenums="1" hl_lines="31 40-60"
+```gdscript title="GDScript" linenums="1" hl_lines="31-35 44-64"
 extends Node
 
 
