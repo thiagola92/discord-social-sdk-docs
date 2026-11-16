@@ -11,6 +11,7 @@
       
       
       
+      
         <link rel="prev" href="../relationships/">
       
       
@@ -21,7 +22,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="zensical-0.0.30">
+      <meta name="generator" content="zensical-0.1.1">
     
     
       
@@ -32,12 +33,12 @@
       
         
       
-      <link rel="stylesheet" href="../../assets/stylesheets/modern/main.3b031116.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/modern/main.ebb7f775.min.css">
       
         
           
         
-        <link rel="stylesheet" href="../../assets/stylesheets/modern/palette.dfe2e883.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/modern/palette.b60ce83d.min.css">
       
       
 
@@ -51,12 +52,12 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback">
         <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
       
     
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,a=__md_scope)=>JSON.parse(t.getItem(a.pathname+"."+e)),__md_set=(e,t,a=localStorage,_=__md_scope)=>{try{a.setItem(_.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    <script>__md_scope=new URL("../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
 
@@ -77,14 +78,11 @@
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer" aria-label="Navigation"></label>
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
     <div data-md-component="skip">
-      
-        
-        <a href="#rich-presence" class="md-skip">
-          Skip to content
-        </a>
-      
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
     </div>
     <div data-md-component="announce">
       
@@ -100,12 +98,13 @@
     <a href="../.." title="Discord Social SDK" class="md-header__button md-logo" aria-label="Discord Social SDK" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 7v14M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
 
     </a>
-    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+    <label class="md-header__button md-icon" for="__drawer">
       
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -157,9 +156,10 @@
     
       
       
-        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+        <label class="md-header__button md-icon" for="__search">
           
           <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Search</span>
         </label>
         <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
   <button type="button" class="md-search__button">
@@ -173,7 +173,7 @@
         <a href="https://github.com/thiagola92/discord-social-sdk" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     thiagola92/discord-social-sdk
@@ -209,7 +209,7 @@
     <a href="../.." title="Discord Social SDK" class="md-nav__button md-logo" aria-label="Discord Social SDK" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 7v14M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
 
     </a>
     Discord Social SDK
@@ -219,7 +219,7 @@
       <a href="https://github.com/thiagola92/discord-social-sdk" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
   </div>
   <div class="md-source__repository">
     thiagola92/discord-social-sdk
@@ -245,8 +245,7 @@
   <span class="md-ellipsis">
     
   
-    About
-  
+  About
 
     
   </span>
@@ -269,13 +268,12 @@
         
   
   
-    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-id-card-lanyard" viewBox="0 0 24 24"><path d="M13.5 8h-3M15 2l-1 2h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h3"/><path d="M16.899 22A5 5 0 0 0 7.1 22M9 2l3 6"/><circle cx="12" cy="15" r="3"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-id-card-lanyard" viewBox="0 0 24 24"><path d="M13.5 8h-3M15 2l-1 2h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h3"/><path d="M16 22a4 4 0 0 0-8 0M9 2l3 6"/><circle cx="12" cy="15" r="3"/></svg>
   
   <span class="md-ellipsis">
     
   
-    Access
-  
+  Access
 
     
   </span>
@@ -303,8 +301,7 @@
   <span class="md-ellipsis">
     
   
-    Installation
-  
+  Installation
 
     
   </span>
@@ -327,13 +324,12 @@
         
   
   
-    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-rocket" viewBox="0 0 24 24"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09"/><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05"/></svg>
   
   <span class="md-ellipsis">
     
   
-    Get Started
-  
+  Get Started
 
     
   </span>
@@ -403,8 +399,7 @@
   <span class="md-ellipsis">
     
   
-    Examples
-  
+  Examples
 
     
   </span>
@@ -420,21 +415,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_5">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Examples
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Examples
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -449,8 +444,7 @@
   <span class="md-ellipsis">
     
   
-    Core
-  
+  Core
 
     
   </span>
@@ -461,10 +455,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -479,8 +473,7 @@
   <span class="md-ellipsis">
     
   
-    Logging
-  
+  Logging
 
     
   </span>
@@ -491,10 +484,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -504,13 +497,12 @@
         
   
   
-    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-ethernet-port" viewBox="0 0 24 24"><path d="m15 20 3-3h2a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2l3 3zM6 8v1M10 8v1M14 8v1M18 8v1"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-ethernet-port" viewBox="0 0 24 24"><path d="M10 8v1M14 8v1M18 8v1M19 17a2 2 0 0 0-1.765 1.059l-.47.882A2 2 0 0 1 15 20H9a2 2 0 0 1-1.765-1.059l-.47-.882A2 2 0 0 0 5 17H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2zM6 8v1"/></svg>
   
   <span class="md-ellipsis">
     
   
-    Status
-  
+  Status
 
     
   </span>
@@ -521,10 +513,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -539,8 +531,7 @@
   <span class="md-ellipsis">
     
   
-    Account Linking
-  
+  Account Linking
 
     
   </span>
@@ -551,10 +542,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -569,8 +560,7 @@
   <span class="md-ellipsis">
     
   
-    Relationships
-  
+  Relationships
 
     
   </span>
@@ -581,10 +571,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
     
@@ -592,6 +582,31 @@
   
   
     <li class="md-nav__item md-nav__item--active">
+      
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sparkles" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594zM20 2v4M22 4h-4"/><circle cx="4" cy="20" r="2"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Rich Presence
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="././" class="md-nav__link md-nav__link--active">
         
@@ -602,8 +617,7 @@
   <span class="md-ellipsis">
     
   
-    Rich Presence
-  
+  Rich Presence
 
     
   </span>
@@ -612,13 +626,154 @@
 
       </a>
       
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#type" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Type
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#details-and-state" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Details and State
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#timestamps" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Timestamps
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#assets" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Assets
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#field-urls" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Field URLs
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#buttons" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Buttons
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#status-text" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Status Text
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#party" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Party
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#party-secret" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Party Secret
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#supported-platforms" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Supported Platforms
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#references" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        References
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -633,8 +788,7 @@
   <span class="md-ellipsis">
     
   
-    Launch
-  
+  Launch
 
     
   </span>
@@ -645,10 +799,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -663,8 +817,7 @@
   <span class="md-ellipsis">
     
   
-    Game Invites
-  
+  Game Invites
 
     
   </span>
@@ -675,10 +828,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -693,8 +846,7 @@
   <span class="md-ellipsis">
     
   
-    Direct Messages
-  
+  Direct Messages
 
     
   </span>
@@ -705,10 +857,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -723,8 +875,7 @@
   <span class="md-ellipsis">
     
   
-    Lobbies
-  
+  Lobbies
 
     
   </span>
@@ -735,10 +886,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -753,8 +904,7 @@
   <span class="md-ellipsis">
     
   
-    Voice
-  
+  Voice
 
     
   </span>
@@ -765,10 +915,11 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -790,8 +941,7 @@
   <span class="md-ellipsis">
     
   
-    C++ to GDScript
-  
+  C++ to GDScript
 
     
   </span>
@@ -819,8 +969,7 @@
   <span class="md-ellipsis">
     
   
-    Security
-  
+  Security
 
     
   </span>
@@ -874,8 +1023,7 @@
   <span class="md-ellipsis">
     
   
-    Development
-  
+  Development
 
     
   </span>
@@ -891,21 +1039,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Development
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_8">
+              <span class="md-nav__icon md-icon"></span>
               
-            
+  
+  Development
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -920,8 +1068,7 @@
   <span class="md-ellipsis">
     
   
-    Prerequisite
-  
+  Prerequisite
 
     
   </span>
@@ -932,10 +1079,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -950,8 +1097,7 @@
   <span class="md-ellipsis">
     
   
-    Build
-  
+  Build
 
     
   </span>
@@ -962,10 +1108,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -980,8 +1126,7 @@
   <span class="md-ellipsis">
     
   
-    Publish
-  
+  Publish
 
     
   </span>
@@ -992,10 +1137,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1010,8 +1155,7 @@
   <span class="md-ellipsis">
     
   
-    Coding
-  
+  Coding
 
     
   </span>
@@ -1022,10 +1166,11 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -1047,8 +1192,7 @@
   <span class="md-ellipsis">
     
   
-    Donation
-  
+  Donation
 
     
   </span>
@@ -1071,10 +1215,17 @@
               <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
                 <div class="md-sidebar__scrollwrap">
                   
-                    <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-                    <div class="md-sidebar-button__wrapper">
-                      <label class="md-sidebar-button" for="__toc"></label>
-                    </div>
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
                   
                   <div class="md-sidebar__inner">
                     
@@ -1096,9 +1247,9 @@
         <li class="md-nav__item">
   <a href="#type" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Type
-      
+      </span>
     </span>
   </a>
   
@@ -1107,9 +1258,9 @@
         <li class="md-nav__item">
   <a href="#details-and-state" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Details and State
-      
+      </span>
     </span>
   </a>
   
@@ -1118,9 +1269,9 @@
         <li class="md-nav__item">
   <a href="#timestamps" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Timestamps
-      
+      </span>
     </span>
   </a>
   
@@ -1129,9 +1280,9 @@
         <li class="md-nav__item">
   <a href="#assets" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Assets
-      
+      </span>
     </span>
   </a>
   
@@ -1140,9 +1291,9 @@
         <li class="md-nav__item">
   <a href="#field-urls" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Field URLs
-      
+      </span>
     </span>
   </a>
   
@@ -1151,9 +1302,9 @@
         <li class="md-nav__item">
   <a href="#buttons" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Buttons
-      
+      </span>
     </span>
   </a>
   
@@ -1162,9 +1313,9 @@
         <li class="md-nav__item">
   <a href="#status-text" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Status Text
-      
+      </span>
     </span>
   </a>
   
@@ -1173,9 +1324,9 @@
         <li class="md-nav__item">
   <a href="#party" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Party
-      
+      </span>
     </span>
   </a>
   
@@ -1184,9 +1335,9 @@
         <li class="md-nav__item">
   <a href="#party-secret" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Party Secret
-      
+      </span>
     </span>
   </a>
   
@@ -1195,9 +1346,9 @@
         <li class="md-nav__item">
   <a href="#supported-platforms" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Supported Platforms
-      
+      </span>
     </span>
   </a>
   
@@ -1206,9 +1357,9 @@
         <li class="md-nav__item">
   <a href="#references" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         References
-      
+      </span>
     </span>
   </a>
   
@@ -1241,6 +1392,7 @@
     <li class="md-path__item">
       <a href="../.." class="md-path__link">
         
+  
   <span class="md-ellipsis">
     About
   </span>
@@ -1256,9 +1408,41 @@
   
     
     
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
       <li class="md-path__item">
         <a href="../" class="md-path__link">
           
+  
   <span class="md-ellipsis">
     Examples
   </span>
@@ -1274,8 +1458,10 @@
 
               
               <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
                 
                   
+
   
   
 
@@ -1342,7 +1528,7 @@
 
 <span class="hll"><span class="k">func</span><span class="w"> </span><span class="n">_on_rich_presence_updated</span><span class="p">(</span><span class="n">result</span><span class="p">:</span><span class="w"> </span><span class="n">DiscordClientResult</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="nb nb-Type">void</span><span class="p">:</span>
 </span><span class="hll"><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="n">result</span><span class="o">.</span><span class="n">successful</span><span class="p">():</span>
-</span><span class="hll"><span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;✅ Rich presence updated!&quot;</span><span class="p">)</span>
+</span><span class="hll"><span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="s2">"✅ Rich presence updated!"</span><span class="p">)</span>
 </span></code></pre></div></td></tr></table></div>
 <p><img alt="" src="../assets/rich_presence_00.png" />  </p>
 <h2 id="details-and-state">Details and State</h2>
@@ -1387,8 +1573,8 @@
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">activity</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivity</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_type</span><span class="p">(</span><span class="n">DiscordActivityTypes</span><span class="o">.</span><span class="n">PLAYING</span><span class="p">)</span>
 
-<span class="hll"><span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details</span><span class="p">(</span><span class="s2">&quot;Tutorial&quot;</span><span class="p">)</span>
-</span><span class="hll"><span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state</span><span class="p">(</span><span class="s2">&quot;In Group&quot;</span><span class="p">)</span>
+<span class="hll"><span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details</span><span class="p">(</span><span class="s2">"Tutorial"</span><span class="p">)</span>
+</span><span class="hll"><span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state</span><span class="p">(</span><span class="s2">"In Group"</span><span class="p">)</span>
 </span>
 <span class="w">    </span><span class="n">client</span><span class="o">.</span><span class="n">update_rich_presence</span><span class="p">(</span><span class="n">activity</span><span class="p">,</span><span class="w"> </span><span class="n">_on_rich_presence_updated</span><span class="p">)</span>
 
@@ -1399,7 +1585,7 @@
 
 <span class="k">func</span><span class="w"> </span><span class="n">_on_rich_presence_updated</span><span class="p">(</span><span class="n">result</span><span class="p">:</span><span class="w"> </span><span class="n">DiscordClientResult</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="nb nb-Type">void</span><span class="p">:</span>
 <span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="n">result</span><span class="o">.</span><span class="n">successful</span><span class="p">():</span>
-<span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;✅ Rich presence updated!&quot;</span><span class="p">)</span>
+<span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="s2">"✅ Rich presence updated!"</span><span class="p">)</span>
 </code></pre></div></td></tr></table></div>
 <p><img alt="" src="../assets/rich_presence_01.png" />  </p>
 <h2 id="timestamps">Timestamps</h2>
@@ -1449,8 +1635,8 @@
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">activity</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivity</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_type</span><span class="p">(</span><span class="n">DiscordActivityTypes</span><span class="o">.</span><span class="n">PLAYING</span><span class="p">)</span>
 
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details</span><span class="p">(</span><span class="s2">&quot;Tutorial&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state</span><span class="p">(</span><span class="s2">&quot;In Group&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details</span><span class="p">(</span><span class="s2">"Tutorial"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state</span><span class="p">(</span><span class="s2">"In Group"</span><span class="p">)</span>
 
 <span class="hll"><span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">timestamps</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivityTimestamps</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
 </span><span class="hll"><span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">ten_minutes_ago</span><span class="p">:</span><span class="w"> </span><span class="nb nb-Type">int</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb nb-Type">int</span><span class="p">(</span><span class="n">Time</span><span class="o">.</span><span class="n">get_unix_time_from_system</span><span class="p">()</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">600</span><span class="p">)</span>
@@ -1466,7 +1652,7 @@
 
 <span class="k">func</span><span class="w"> </span><span class="n">_on_rich_presence_updated</span><span class="p">(</span><span class="n">result</span><span class="p">:</span><span class="w"> </span><span class="n">DiscordClientResult</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="nb nb-Type">void</span><span class="p">:</span>
 <span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="n">result</span><span class="o">.</span><span class="n">successful</span><span class="p">():</span>
-<span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;✅ Rich presence updated!&quot;</span><span class="p">)</span>
+<span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="s2">"✅ Rich presence updated!"</span><span class="p">)</span>
 </code></pre></div></td></tr></table></div>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
@@ -1528,8 +1714,8 @@
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">activity</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivity</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_type</span><span class="p">(</span><span class="n">DiscordActivityTypes</span><span class="o">.</span><span class="n">PLAYING</span><span class="p">)</span>
 
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details</span><span class="p">(</span><span class="s2">&quot;Tutorial&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state</span><span class="p">(</span><span class="s2">&quot;In Group&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details</span><span class="p">(</span><span class="s2">"Tutorial"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state</span><span class="p">(</span><span class="s2">"In Group"</span><span class="p">)</span>
 
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">timestamps</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivityTimestamps</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">ten_minutes_ago</span><span class="p">:</span><span class="w"> </span><span class="nb nb-Type">int</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb nb-Type">int</span><span class="p">(</span><span class="n">Time</span><span class="o">.</span><span class="n">get_unix_time_from_system</span><span class="p">()</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">600</span><span class="p">)</span>
@@ -1537,11 +1723,11 @@
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_timestamps</span><span class="p">(</span><span class="n">timestamps</span><span class="p">)</span>
 
 <span class="hll"><span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">assets</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivityAssets</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
-</span><span class="hll"><span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_image</span><span class="p">(</span><span class="s2">&quot;surprise&quot;</span><span class="p">)</span>
-</span><span class="hll"><span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_text</span><span class="p">(</span><span class="s2">&quot;Surprise&quot;</span><span class="p">)</span>
-</span><span class="hll"><span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_image</span><span class="p">(</span><span class="s2">&quot;happy-face&quot;</span><span class="p">)</span>
-</span><span class="hll"><span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_text</span><span class="p">(</span><span class="s2">&quot;Happy face&quot;</span><span class="p">)</span>
-</span><span class="hll"><span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_invite_cover_image</span><span class="p">(</span><span class="s2">&quot;thumbnail&quot;</span><span class="p">)</span>
+</span><span class="hll"><span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_image</span><span class="p">(</span><span class="s2">"surprise"</span><span class="p">)</span>
+</span><span class="hll"><span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_text</span><span class="p">(</span><span class="s2">"Surprise"</span><span class="p">)</span>
+</span><span class="hll"><span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_image</span><span class="p">(</span><span class="s2">"happy-face"</span><span class="p">)</span>
+</span><span class="hll"><span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_text</span><span class="p">(</span><span class="s2">"Happy face"</span><span class="p">)</span>
+</span><span class="hll"><span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_invite_cover_image</span><span class="p">(</span><span class="s2">"thumbnail"</span><span class="p">)</span>
 </span><span class="hll"><span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_assets</span><span class="p">(</span><span class="n">assets</span><span class="p">)</span>
 </span>
 <span class="w">    </span><span class="n">client</span><span class="o">.</span><span class="n">update_rich_presence</span><span class="p">(</span><span class="n">activity</span><span class="p">,</span><span class="w"> </span><span class="n">_on_rich_presence_updated</span><span class="p">)</span>
@@ -1553,7 +1739,7 @@
 
 <span class="k">func</span><span class="w"> </span><span class="n">_on_rich_presence_updated</span><span class="p">(</span><span class="n">result</span><span class="p">:</span><span class="w"> </span><span class="n">DiscordClientResult</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="nb nb-Type">void</span><span class="p">:</span>
 <span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="n">result</span><span class="o">.</span><span class="n">successful</span><span class="p">():</span>
-<span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;✅ Rich presence updated!&quot;</span><span class="p">)</span>
+<span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="s2">"✅ Rich presence updated!"</span><span class="p">)</span>
 </code></pre></div></td></tr></table></div>
 <p><img alt="" src="../assets/rich_presence_03.png" />  </p>
 <h2 id="field-urls">Field URLs</h2>
@@ -1614,8 +1800,8 @@
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">activity</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivity</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_type</span><span class="p">(</span><span class="n">DiscordActivityTypes</span><span class="o">.</span><span class="n">PLAYING</span><span class="p">)</span>
 
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details</span><span class="p">(</span><span class="s2">&quot;Tutorial&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state</span><span class="p">(</span><span class="s2">&quot;In Group&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details</span><span class="p">(</span><span class="s2">"Tutorial"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state</span><span class="p">(</span><span class="s2">"In Group"</span><span class="p">)</span>
 
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">timestamps</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivityTimestamps</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">ten_minutes_ago</span><span class="p">:</span><span class="w"> </span><span class="nb nb-Type">int</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb nb-Type">int</span><span class="p">(</span><span class="n">Time</span><span class="o">.</span><span class="n">get_unix_time_from_system</span><span class="p">()</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">600</span><span class="p">)</span>
@@ -1623,15 +1809,15 @@
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_timestamps</span><span class="p">(</span><span class="n">timestamps</span><span class="p">)</span>
 
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">assets</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivityAssets</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_image</span><span class="p">(</span><span class="s2">&quot;surprise&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_text</span><span class="p">(</span><span class="s2">&quot;Surprise&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_image</span><span class="p">(</span><span class="s2">&quot;happy-face&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_text</span><span class="p">(</span><span class="s2">&quot;Happy face&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_invite_cover_image</span><span class="p">(</span><span class="s2">&quot;thumbnail&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_image</span><span class="p">(</span><span class="s2">"surprise"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_text</span><span class="p">(</span><span class="s2">"Surprise"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_image</span><span class="p">(</span><span class="s2">"happy-face"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_text</span><span class="p">(</span><span class="s2">"Happy face"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_invite_cover_image</span><span class="p">(</span><span class="s2">"thumbnail"</span><span class="p">)</span>
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_assets</span><span class="p">(</span><span class="n">assets</span><span class="p">)</span>
 
-<span class="hll"><span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details_url</span><span class="p">(</span><span class="s2">&quot;https://github.com/thiagola92/discord-social-sdk/tree/main&quot;</span><span class="p">)</span>
-</span><span class="hll"><span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state_url</span><span class="p">(</span><span class="s2">&quot;https://store.godotengine.org/asset/thiagola92/discord-social-sdk/&quot;</span><span class="p">)</span>
+<span class="hll"><span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details_url</span><span class="p">(</span><span class="s2">"https://github.com/thiagola92/discord-social-sdk/tree/main"</span><span class="p">)</span>
+</span><span class="hll"><span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state_url</span><span class="p">(</span><span class="s2">"https://store.godotengine.org/asset/thiagola92/discord-social-sdk/"</span><span class="p">)</span>
 </span>
 <span class="w">    </span><span class="n">client</span><span class="o">.</span><span class="n">update_rich_presence</span><span class="p">(</span><span class="n">activity</span><span class="p">,</span><span class="w"> </span><span class="n">_on_rich_presence_updated</span><span class="p">)</span>
 
@@ -1642,7 +1828,7 @@
 
 <span class="k">func</span><span class="w"> </span><span class="n">_on_rich_presence_updated</span><span class="p">(</span><span class="n">result</span><span class="p">:</span><span class="w"> </span><span class="n">DiscordClientResult</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="nb nb-Type">void</span><span class="p">:</span>
 <span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="n">result</span><span class="o">.</span><span class="n">successful</span><span class="p">():</span>
-<span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;✅ Rich presence updated!&quot;</span><span class="p">)</span>
+<span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="s2">"✅ Rich presence updated!"</span><span class="p">)</span>
 </code></pre></div></td></tr></table></div>
 <p><img alt="" src="../assets/rich_presence_04.png" />  </p>
 <h2 id="buttons">Buttons</h2>
@@ -1708,8 +1894,8 @@
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">activity</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivity</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_type</span><span class="p">(</span><span class="n">DiscordActivityTypes</span><span class="o">.</span><span class="n">PLAYING</span><span class="p">)</span>
 
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details</span><span class="p">(</span><span class="s2">&quot;Tutorial&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state</span><span class="p">(</span><span class="s2">&quot;In Group&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details</span><span class="p">(</span><span class="s2">"Tutorial"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state</span><span class="p">(</span><span class="s2">"In Group"</span><span class="p">)</span>
 
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">timestamps</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivityTimestamps</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">ten_minutes_ago</span><span class="p">:</span><span class="w"> </span><span class="nb nb-Type">int</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb nb-Type">int</span><span class="p">(</span><span class="n">Time</span><span class="o">.</span><span class="n">get_unix_time_from_system</span><span class="p">()</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">600</span><span class="p">)</span>
@@ -1717,19 +1903,19 @@
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_timestamps</span><span class="p">(</span><span class="n">timestamps</span><span class="p">)</span>
 
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">assets</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivityAssets</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_image</span><span class="p">(</span><span class="s2">&quot;surprise&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_text</span><span class="p">(</span><span class="s2">&quot;Surprise&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_image</span><span class="p">(</span><span class="s2">&quot;happy-face&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_text</span><span class="p">(</span><span class="s2">&quot;Happy face&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_invite_cover_image</span><span class="p">(</span><span class="s2">&quot;thumbnail&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_image</span><span class="p">(</span><span class="s2">"surprise"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_text</span><span class="p">(</span><span class="s2">"Surprise"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_image</span><span class="p">(</span><span class="s2">"happy-face"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_text</span><span class="p">(</span><span class="s2">"Happy face"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_invite_cover_image</span><span class="p">(</span><span class="s2">"thumbnail"</span><span class="p">)</span>
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_assets</span><span class="p">(</span><span class="n">assets</span><span class="p">)</span>
 
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details_url</span><span class="p">(</span><span class="s2">&quot;https://github.com/thiagola92/discord-social-sdk/tree/main&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state_url</span><span class="p">(</span><span class="s2">&quot;https://store.godotengine.org/asset/thiagola92/discord-social-sdk/&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details_url</span><span class="p">(</span><span class="s2">"https://github.com/thiagola92/discord-social-sdk/tree/main"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state_url</span><span class="p">(</span><span class="s2">"https://store.godotengine.org/asset/thiagola92/discord-social-sdk/"</span><span class="p">)</span>
 
 <span class="hll"><span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">issue_button</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivityButton</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
-</span><span class="hll"><span class="w">    </span><span class="n">issue_button</span><span class="o">.</span><span class="n">set_label</span><span class="p">(</span><span class="s2">&quot;Report bugs&quot;</span><span class="p">)</span>
-</span><span class="hll"><span class="w">    </span><span class="n">issue_button</span><span class="o">.</span><span class="n">set_url</span><span class="p">(</span><span class="s2">&quot;https://github.com/thiagola92/discord-social-sdk/issues&quot;</span><span class="p">)</span>
+</span><span class="hll"><span class="w">    </span><span class="n">issue_button</span><span class="o">.</span><span class="n">set_label</span><span class="p">(</span><span class="s2">"Report bugs"</span><span class="p">)</span>
+</span><span class="hll"><span class="w">    </span><span class="n">issue_button</span><span class="o">.</span><span class="n">set_url</span><span class="p">(</span><span class="s2">"https://github.com/thiagola92/discord-social-sdk/issues"</span><span class="p">)</span>
 </span><span class="hll"><span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">add_button</span><span class="p">(</span><span class="n">issue_button</span><span class="p">)</span>
 </span>
 <span class="w">    </span><span class="n">client</span><span class="o">.</span><span class="n">update_rich_presence</span><span class="p">(</span><span class="n">activity</span><span class="p">,</span><span class="w"> </span><span class="n">_on_rich_presence_updated</span><span class="p">)</span>
@@ -1741,7 +1927,7 @@
 
 <span class="k">func</span><span class="w"> </span><span class="n">_on_rich_presence_updated</span><span class="p">(</span><span class="n">result</span><span class="p">:</span><span class="w"> </span><span class="n">DiscordClientResult</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="nb nb-Type">void</span><span class="p">:</span>
 <span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="n">result</span><span class="o">.</span><span class="n">successful</span><span class="p">():</span>
-<span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;✅ Rich presence updated!&quot;</span><span class="p">)</span>
+<span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="s2">"✅ Rich presence updated!"</span><span class="p">)</span>
 </code></pre></div></td></tr></table></div>
 <p><img alt="" src="../assets/rich_presence_05.png" />  </p>
 <div class="admonition note">
@@ -1812,8 +1998,8 @@
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">activity</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivity</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_type</span><span class="p">(</span><span class="n">DiscordActivityTypes</span><span class="o">.</span><span class="n">PLAYING</span><span class="p">)</span>
 
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details</span><span class="p">(</span><span class="s2">&quot;Tutorial&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state</span><span class="p">(</span><span class="s2">&quot;In Group&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details</span><span class="p">(</span><span class="s2">"Tutorial"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state</span><span class="p">(</span><span class="s2">"In Group"</span><span class="p">)</span>
 
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">timestamps</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivityTimestamps</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">ten_minutes_ago</span><span class="p">:</span><span class="w"> </span><span class="nb nb-Type">int</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb nb-Type">int</span><span class="p">(</span><span class="n">Time</span><span class="o">.</span><span class="n">get_unix_time_from_system</span><span class="p">()</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">600</span><span class="p">)</span>
@@ -1821,19 +2007,19 @@
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_timestamps</span><span class="p">(</span><span class="n">timestamps</span><span class="p">)</span>
 
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">assets</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivityAssets</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_image</span><span class="p">(</span><span class="s2">&quot;surprise&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_text</span><span class="p">(</span><span class="s2">&quot;Surprise&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_image</span><span class="p">(</span><span class="s2">&quot;happy-face&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_text</span><span class="p">(</span><span class="s2">&quot;Happy face&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_invite_cover_image</span><span class="p">(</span><span class="s2">&quot;thumbnail&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_image</span><span class="p">(</span><span class="s2">"surprise"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_text</span><span class="p">(</span><span class="s2">"Surprise"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_image</span><span class="p">(</span><span class="s2">"happy-face"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_text</span><span class="p">(</span><span class="s2">"Happy face"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_invite_cover_image</span><span class="p">(</span><span class="s2">"thumbnail"</span><span class="p">)</span>
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_assets</span><span class="p">(</span><span class="n">assets</span><span class="p">)</span>
 
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details_url</span><span class="p">(</span><span class="s2">&quot;https://github.com/thiagola92/discord-social-sdk/tree/main&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state_url</span><span class="p">(</span><span class="s2">&quot;https://store.godotengine.org/asset/thiagola92/discord-social-sdk/&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details_url</span><span class="p">(</span><span class="s2">"https://github.com/thiagola92/discord-social-sdk/tree/main"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state_url</span><span class="p">(</span><span class="s2">"https://store.godotengine.org/asset/thiagola92/discord-social-sdk/"</span><span class="p">)</span>
 
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">issue_button</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivityButton</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
-<span class="w">    </span><span class="n">issue_button</span><span class="o">.</span><span class="n">set_label</span><span class="p">(</span><span class="s2">&quot;Report bugs&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">issue_button</span><span class="o">.</span><span class="n">set_url</span><span class="p">(</span><span class="s2">&quot;https://github.com/thiagola92/discord-social-sdk/issues&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">issue_button</span><span class="o">.</span><span class="n">set_label</span><span class="p">(</span><span class="s2">"Report bugs"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">issue_button</span><span class="o">.</span><span class="n">set_url</span><span class="p">(</span><span class="s2">"https://github.com/thiagola92/discord-social-sdk/issues"</span><span class="p">)</span>
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">add_button</span><span class="p">(</span><span class="n">issue_button</span><span class="p">)</span>
 
 <span class="hll"><span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_status_display_type</span><span class="p">(</span><span class="n">DiscordStatusDisplayTypes</span><span class="o">.</span><span class="n">STATE</span><span class="p">)</span>
@@ -1847,7 +2033,7 @@
 
 <span class="k">func</span><span class="w"> </span><span class="n">_on_rich_presence_updated</span><span class="p">(</span><span class="n">result</span><span class="p">:</span><span class="w"> </span><span class="n">DiscordClientResult</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="nb nb-Type">void</span><span class="p">:</span>
 <span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="n">result</span><span class="o">.</span><span class="n">successful</span><span class="p">():</span>
-<span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;✅ Rich presence updated!&quot;</span><span class="p">)</span>
+<span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="s2">"✅ Rich presence updated!"</span><span class="p">)</span>
 </code></pre></div></td></tr></table></div>
 <h2 id="party">Party</h2>
 <p>Inform others about your party/group state. </p>
@@ -1921,8 +2107,8 @@
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">activity</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivity</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_type</span><span class="p">(</span><span class="n">DiscordActivityTypes</span><span class="o">.</span><span class="n">PLAYING</span><span class="p">)</span>
 
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details</span><span class="p">(</span><span class="s2">&quot;Tutorial&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state</span><span class="p">(</span><span class="s2">&quot;In Group&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details</span><span class="p">(</span><span class="s2">"Tutorial"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state</span><span class="p">(</span><span class="s2">"In Group"</span><span class="p">)</span>
 
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">timestamps</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivityTimestamps</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">ten_minutes_ago</span><span class="p">:</span><span class="w"> </span><span class="nb nb-Type">int</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb nb-Type">int</span><span class="p">(</span><span class="n">Time</span><span class="o">.</span><span class="n">get_unix_time_from_system</span><span class="p">()</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">600</span><span class="p">)</span>
@@ -1930,25 +2116,25 @@
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_timestamps</span><span class="p">(</span><span class="n">timestamps</span><span class="p">)</span>
 
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">assets</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivityAssets</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_image</span><span class="p">(</span><span class="s2">&quot;surprise&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_text</span><span class="p">(</span><span class="s2">&quot;Surprise&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_image</span><span class="p">(</span><span class="s2">&quot;happy-face&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_text</span><span class="p">(</span><span class="s2">&quot;Happy face&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_invite_cover_image</span><span class="p">(</span><span class="s2">&quot;thumbnail&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_image</span><span class="p">(</span><span class="s2">"surprise"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_text</span><span class="p">(</span><span class="s2">"Surprise"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_image</span><span class="p">(</span><span class="s2">"happy-face"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_text</span><span class="p">(</span><span class="s2">"Happy face"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_invite_cover_image</span><span class="p">(</span><span class="s2">"thumbnail"</span><span class="p">)</span>
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_assets</span><span class="p">(</span><span class="n">assets</span><span class="p">)</span>
 
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details_url</span><span class="p">(</span><span class="s2">&quot;https://github.com/thiagola92/discord-social-sdk/tree/main&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state_url</span><span class="p">(</span><span class="s2">&quot;https://store.godotengine.org/asset/thiagola92/discord-social-sdk/&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details_url</span><span class="p">(</span><span class="s2">"https://github.com/thiagola92/discord-social-sdk/tree/main"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state_url</span><span class="p">(</span><span class="s2">"https://store.godotengine.org/asset/thiagola92/discord-social-sdk/"</span><span class="p">)</span>
 
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">issue_button</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivityButton</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
-<span class="w">    </span><span class="n">issue_button</span><span class="o">.</span><span class="n">set_label</span><span class="p">(</span><span class="s2">&quot;Report bugs&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">issue_button</span><span class="o">.</span><span class="n">set_url</span><span class="p">(</span><span class="s2">&quot;https://github.com/thiagola92/discord-social-sdk/issues&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">issue_button</span><span class="o">.</span><span class="n">set_label</span><span class="p">(</span><span class="s2">"Report bugs"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">issue_button</span><span class="o">.</span><span class="n">set_url</span><span class="p">(</span><span class="s2">"https://github.com/thiagola92/discord-social-sdk/issues"</span><span class="p">)</span>
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">add_button</span><span class="p">(</span><span class="n">issue_button</span><span class="p">)</span>
 
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_status_display_type</span><span class="p">(</span><span class="n">DiscordStatusDisplayTypes</span><span class="o">.</span><span class="n">STATE</span><span class="p">)</span>
 
 <span class="hll"><span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">party</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivityParty</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
-</span><span class="hll"><span class="w">    </span><span class="n">party</span><span class="o">.</span><span class="n">set_id</span><span class="p">(</span><span class="s2">&quot;party1234&quot;</span><span class="p">)</span>
+</span><span class="hll"><span class="w">    </span><span class="n">party</span><span class="o">.</span><span class="n">set_id</span><span class="p">(</span><span class="s2">"party1234"</span><span class="p">)</span>
 </span><span class="hll"><span class="w">    </span><span class="n">party</span><span class="o">.</span><span class="n">set_current_size</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 </span><span class="hll"><span class="w">    </span><span class="n">party</span><span class="o">.</span><span class="n">set_max_size</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span>
 </span><span class="hll"><span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_party</span><span class="p">(</span><span class="n">party</span><span class="p">)</span>
@@ -1962,7 +2148,7 @@
 
 <span class="k">func</span><span class="w"> </span><span class="n">_on_rich_presence_updated</span><span class="p">(</span><span class="n">result</span><span class="p">:</span><span class="w"> </span><span class="n">DiscordClientResult</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="nb nb-Type">void</span><span class="p">:</span>
 <span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="n">result</span><span class="o">.</span><span class="n">successful</span><span class="p">():</span>
-<span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;✅ Rich presence updated!&quot;</span><span class="p">)</span>
+<span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="s2">"✅ Rich presence updated!"</span><span class="p">)</span>
 </code></pre></div></td></tr></table></div>
 <p><img alt="" src="../assets/rich_presence_07.png" />  </p>
 <h2 id="party-secret">Party Secret</h2>
@@ -2045,8 +2231,8 @@ The section <a href="../game_invites/">Game Invites</a> will show how is used.  
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">activity</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivity</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_type</span><span class="p">(</span><span class="n">DiscordActivityTypes</span><span class="o">.</span><span class="n">PLAYING</span><span class="p">)</span>
 
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details</span><span class="p">(</span><span class="s2">&quot;Tutorial&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state</span><span class="p">(</span><span class="s2">&quot;In Group&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details</span><span class="p">(</span><span class="s2">"Tutorial"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state</span><span class="p">(</span><span class="s2">"In Group"</span><span class="p">)</span>
 
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">timestamps</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivityTimestamps</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">ten_minutes_ago</span><span class="p">:</span><span class="w"> </span><span class="nb nb-Type">int</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb nb-Type">int</span><span class="p">(</span><span class="n">Time</span><span class="o">.</span><span class="n">get_unix_time_from_system</span><span class="p">()</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">600</span><span class="p">)</span>
@@ -2054,32 +2240,32 @@ The section <a href="../game_invites/">Game Invites</a> will show how is used.  
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_timestamps</span><span class="p">(</span><span class="n">timestamps</span><span class="p">)</span>
 
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">assets</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivityAssets</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_image</span><span class="p">(</span><span class="s2">&quot;surprise&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_text</span><span class="p">(</span><span class="s2">&quot;Surprise&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_image</span><span class="p">(</span><span class="s2">&quot;happy-face&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_text</span><span class="p">(</span><span class="s2">&quot;Happy face&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_invite_cover_image</span><span class="p">(</span><span class="s2">&quot;thumbnail&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_image</span><span class="p">(</span><span class="s2">"surprise"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_text</span><span class="p">(</span><span class="s2">"Surprise"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_image</span><span class="p">(</span><span class="s2">"happy-face"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_text</span><span class="p">(</span><span class="s2">"Happy face"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_invite_cover_image</span><span class="p">(</span><span class="s2">"thumbnail"</span><span class="p">)</span>
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_assets</span><span class="p">(</span><span class="n">assets</span><span class="p">)</span>
 
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details_url</span><span class="p">(</span><span class="s2">&quot;https://github.com/thiagola92/discord-social-sdk/tree/main&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state_url</span><span class="p">(</span><span class="s2">&quot;https://store.godotengine.org/asset/thiagola92/discord-social-sdk/&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details_url</span><span class="p">(</span><span class="s2">"https://github.com/thiagola92/discord-social-sdk/tree/main"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state_url</span><span class="p">(</span><span class="s2">"https://store.godotengine.org/asset/thiagola92/discord-social-sdk/"</span><span class="p">)</span>
 
 <span class="hll"><span class="w">    </span><span class="c1">#var issue_button := DiscordActivityButton.new()</span>
-</span><span class="hll"><span class="w">    </span><span class="c1">#issue_button.set_label(&quot;Report bugs&quot;)</span>
-</span><span class="hll"><span class="w">    </span><span class="c1">#issue_button.set_url(&quot;https://github.com/thiagola92/discord-social-sdk/issues&quot;)</span>
+</span><span class="hll"><span class="w">    </span><span class="c1">#issue_button.set_label("Report bugs")</span>
+</span><span class="hll"><span class="w">    </span><span class="c1">#issue_button.set_url("https://github.com/thiagola92/discord-social-sdk/issues")</span>
 </span><span class="hll"><span class="w">    </span><span class="c1">#activity.add_button(issue_button)</span>
 </span>
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_status_display_type</span><span class="p">(</span><span class="n">DiscordStatusDisplayTypes</span><span class="o">.</span><span class="n">STATE</span><span class="p">)</span>
 
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">party</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivityParty</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
-<span class="w">    </span><span class="n">party</span><span class="o">.</span><span class="n">set_id</span><span class="p">(</span><span class="s2">&quot;party1234&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">party</span><span class="o">.</span><span class="n">set_id</span><span class="p">(</span><span class="s2">"party1234"</span><span class="p">)</span>
 <span class="w">    </span><span class="n">party</span><span class="o">.</span><span class="n">set_current_size</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 <span class="w">    </span><span class="n">party</span><span class="o">.</span><span class="n">set_max_size</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span>
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_party</span><span class="p">(</span><span class="n">party</span><span class="p">)</span>
 
 <span class="hll"><span class="w">    </span><span class="c1"># Cannot be used with buttons.</span>
 </span><span class="hll"><span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">secrets</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivitySecrets</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
-</span><span class="hll"><span class="w">    </span><span class="n">secrets</span><span class="o">.</span><span class="n">set_join</span><span class="p">(</span><span class="s2">&quot;your-join-secret&quot;</span><span class="p">)</span>
+</span><span class="hll"><span class="w">    </span><span class="n">secrets</span><span class="o">.</span><span class="n">set_join</span><span class="p">(</span><span class="s2">"your-join-secret"</span><span class="p">)</span>
 </span><span class="hll"><span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_secrets</span><span class="p">(</span><span class="n">secrets</span><span class="p">)</span>
 </span>
 <span class="w">    </span><span class="n">client</span><span class="o">.</span><span class="n">update_rich_presence</span><span class="p">(</span><span class="n">activity</span><span class="p">,</span><span class="w"> </span><span class="n">_on_rich_presence_updated</span><span class="p">)</span>
@@ -2091,7 +2277,7 @@ The section <a href="../game_invites/">Game Invites</a> will show how is used.  
 
 <span class="k">func</span><span class="w"> </span><span class="n">_on_rich_presence_updated</span><span class="p">(</span><span class="n">result</span><span class="p">:</span><span class="w"> </span><span class="n">DiscordClientResult</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="nb nb-Type">void</span><span class="p">:</span>
 <span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="n">result</span><span class="o">.</span><span class="n">successful</span><span class="p">():</span>
-<span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;✅ Rich presence updated!&quot;</span><span class="p">)</span>
+<span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="s2">"✅ Rich presence updated!"</span><span class="p">)</span>
 </code></pre></div></td></tr></table></div>
 <h2 id="supported-platforms">Supported Platforms</h2>
 <p>Limit platforms that can join your activity.  </p>
@@ -2171,8 +2357,8 @@ The section <a href="../game_invites/">Game Invites</a> will show how is used.  
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">activity</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivity</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_type</span><span class="p">(</span><span class="n">DiscordActivityTypes</span><span class="o">.</span><span class="n">PLAYING</span><span class="p">)</span>
 
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details</span><span class="p">(</span><span class="s2">&quot;Tutorial&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state</span><span class="p">(</span><span class="s2">&quot;In Group&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details</span><span class="p">(</span><span class="s2">"Tutorial"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state</span><span class="p">(</span><span class="s2">"In Group"</span><span class="p">)</span>
 
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">timestamps</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivityTimestamps</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">ten_minutes_ago</span><span class="p">:</span><span class="w"> </span><span class="nb nb-Type">int</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb nb-Type">int</span><span class="p">(</span><span class="n">Time</span><span class="o">.</span><span class="n">get_unix_time_from_system</span><span class="p">()</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">600</span><span class="p">)</span>
@@ -2180,32 +2366,32 @@ The section <a href="../game_invites/">Game Invites</a> will show how is used.  
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_timestamps</span><span class="p">(</span><span class="n">timestamps</span><span class="p">)</span>
 
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">assets</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivityAssets</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_image</span><span class="p">(</span><span class="s2">&quot;surprise&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_text</span><span class="p">(</span><span class="s2">&quot;Surprise&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_image</span><span class="p">(</span><span class="s2">&quot;happy-face&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_text</span><span class="p">(</span><span class="s2">&quot;Happy face&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_invite_cover_image</span><span class="p">(</span><span class="s2">&quot;thumbnail&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_image</span><span class="p">(</span><span class="s2">"surprise"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_large_text</span><span class="p">(</span><span class="s2">"Surprise"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_image</span><span class="p">(</span><span class="s2">"happy-face"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_small_text</span><span class="p">(</span><span class="s2">"Happy face"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">assets</span><span class="o">.</span><span class="n">set_invite_cover_image</span><span class="p">(</span><span class="s2">"thumbnail"</span><span class="p">)</span>
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_assets</span><span class="p">(</span><span class="n">assets</span><span class="p">)</span>
 
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details_url</span><span class="p">(</span><span class="s2">&quot;https://github.com/thiagola92/discord-social-sdk/tree/main&quot;</span><span class="p">)</span>
-<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state_url</span><span class="p">(</span><span class="s2">&quot;https://store.godotengine.org/asset/thiagola92/discord-social-sdk/&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_details_url</span><span class="p">(</span><span class="s2">"https://github.com/thiagola92/discord-social-sdk/tree/main"</span><span class="p">)</span>
+<span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_state_url</span><span class="p">(</span><span class="s2">"https://store.godotengine.org/asset/thiagola92/discord-social-sdk/"</span><span class="p">)</span>
 
 <span class="w">    </span><span class="c1">#var issue_button := DiscordActivityButton.new()</span>
-<span class="w">    </span><span class="c1">#issue_button.set_label(&quot;Report bugs&quot;)</span>
-<span class="w">    </span><span class="c1">#issue_button.set_url(&quot;https://github.com/thiagola92/discord-social-sdk/issues&quot;)</span>
+<span class="w">    </span><span class="c1">#issue_button.set_label("Report bugs")</span>
+<span class="w">    </span><span class="c1">#issue_button.set_url("https://github.com/thiagola92/discord-social-sdk/issues")</span>
 <span class="w">    </span><span class="c1">#activity.add_button(issue_button)</span>
 
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_status_display_type</span><span class="p">(</span><span class="n">DiscordStatusDisplayTypes</span><span class="o">.</span><span class="n">STATE</span><span class="p">)</span>
 
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">party</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivityParty</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
-<span class="w">    </span><span class="n">party</span><span class="o">.</span><span class="n">set_id</span><span class="p">(</span><span class="s2">&quot;party1234&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">party</span><span class="o">.</span><span class="n">set_id</span><span class="p">(</span><span class="s2">"party1234"</span><span class="p">)</span>
 <span class="w">    </span><span class="n">party</span><span class="o">.</span><span class="n">set_current_size</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 <span class="w">    </span><span class="n">party</span><span class="o">.</span><span class="n">set_max_size</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span>
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_party</span><span class="p">(</span><span class="n">party</span><span class="p">)</span>
 
 <span class="w">    </span><span class="c1"># Cannot be used with buttons.</span>
 <span class="w">    </span><span class="k">var</span><span class="w"> </span><span class="n">secrets</span><span class="w"> </span><span class="p">:</span><span class="o">=</span><span class="w"> </span><span class="n">DiscordActivitySecrets</span><span class="o">.</span><span class="n">new</span><span class="p">()</span>
-<span class="w">    </span><span class="n">secrets</span><span class="o">.</span><span class="n">set_join</span><span class="p">(</span><span class="s2">&quot;your-join-secret&quot;</span><span class="p">)</span>
+<span class="w">    </span><span class="n">secrets</span><span class="o">.</span><span class="n">set_join</span><span class="p">(</span><span class="s2">"your-join-secret"</span><span class="p">)</span>
 <span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_secrets</span><span class="p">(</span><span class="n">secrets</span><span class="p">)</span>
 
 <span class="hll"><span class="w">    </span><span class="n">activity</span><span class="o">.</span><span class="n">set_supported_platforms</span><span class="p">(</span><span class="n">DiscordActivityGamePlatforms</span><span class="o">.</span><span class="n">DESKTOP</span><span class="p">)</span>
@@ -2219,7 +2405,7 @@ The section <a href="../game_invites/">Game Invites</a> will show how is used.  
 
 <span class="k">func</span><span class="w"> </span><span class="n">_on_rich_presence_updated</span><span class="p">(</span><span class="n">result</span><span class="p">:</span><span class="w"> </span><span class="n">DiscordClientResult</span><span class="p">)</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="nb nb-Type">void</span><span class="p">:</span>
 <span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="n">result</span><span class="o">.</span><span class="n">successful</span><span class="p">():</span>
-<span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;✅ Rich presence updated!&quot;</span><span class="p">)</span>
+<span class="w">        </span><span class="nb">print</span><span class="p">(</span><span class="s2">"✅ Rich presence updated!"</span><span class="p">)</span>
 </code></pre></div></td></tr></table></div>
 <h2 id="references">References</h2>
 <ul>
@@ -2319,12 +2505,28 @@ The section <a href="../game_invites/">Game Invites</a> will show how is used.  
   
 </div>
       
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://discord.gg/vzpXeA2yyv" target="_blank" rel="noopener" title="discord.gg" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M492.5 69.8c-.2-.3-.4-.6-.8-.7-38.1-17.5-78.4-30-119.7-37.1-.4-.1-.8 0-1.1.1s-.6.4-.8.8c-5.5 9.9-10.5 20.2-14.9 30.6-44.6-6.8-89.9-6.8-134.4 0-4.5-10.5-9.5-20.7-15.1-30.6-.2-.3-.5-.6-.8-.8s-.7-.2-1.1-.2C162.5 39 122.2 51.5 84.1 69c-.3.1-.6.4-.8.7C7.1 183.5-13.8 294.6-3.6 404.2c0 .3.1.5.2.8s.3.4.5.6c44.4 32.9 94 58 146.8 74.2.4.1.8.1 1.1 0s.7-.4.9-.7c11.3-15.4 21.4-31.8 30-48.8.1-.2.2-.5.2-.8s0-.5-.1-.8-.2-.5-.4-.6-.4-.3-.7-.4c-15.8-6.1-31.2-13.4-45.9-21.9-.3-.2-.5-.4-.7-.6s-.3-.6-.3-.9 0-.6.2-.9.3-.5.6-.7c3.1-2.3 6.2-4.7 9.1-7.1.3-.2.6-.4.9-.4s.7 0 1 .1c96.2 43.9 200.4 43.9 295.5 0 .3-.1.7-.2 1-.2s.7.2.9.4c2.9 2.4 6 4.9 9.1 7.2.2.2.4.4.6.7s.2.6.2.9-.1.6-.3.9-.4.5-.6.6c-14.7 8.6-30 15.9-45.9 21.8-.2.1-.5.2-.7.4s-.3.4-.4.7-.1.5-.1.8.1.5.2.8c8.8 17 18.8 33.3 30 48.8.2.3.6.6.9.7s.8.1 1.1 0c52.9-16.2 102.6-41.3 147.1-74.2.2-.2.4-.4.5-.6s.2-.5.2-.8c12.3-126.8-20.5-236.9-86.9-334.5zm-302 267.7c-29 0-52.8-26.6-52.8-59.2s23.4-59.2 52.8-59.2c29.7 0 53.3 26.8 52.8 59.2 0 32.7-23.4 59.2-52.8 59.2m195.4 0c-29 0-52.8-26.6-52.8-59.2s23.4-59.2 52.8-59.2c29.7 0 53.3 26.8 52.8 59.2 0 32.7-23.2 59.2-52.8 59.2"/></svg>
+    </a>
+  
+</div>
+      
     </div>
   </div>
 </footer>
       
     </div>
-    <div class="md-dialog" data-md-component="dialog">
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
@@ -2332,10 +2534,14 @@ The section <a href="../game_invites/">Game Invites</a> will show how is used.  
     
       
       
-      <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["announce.dismiss","content.code.annotate","content.code.copy","content.code.select","content.footnote.tooltips","content.tabs.link","content.tooltips","navigation.footer","navigation.indexes","navigation.instant","navigation.instant.prefetch","navigation.path","navigation.top","navigation.tracking","search.highlight"],"search":"../../assets/javascripts/workers/search.e2d2d235.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["announce.dismiss","content.code.annotate","content.code.copy","content.code.select","content.footnote.tooltips","content.tabs.link","content.tooltips","navigation.footer","navigation.indexes","navigation.instant","navigation.instant.prefetch","navigation.path","navigation.top","navigation.tracking","search.highlight"],"redirect":null,"search":"../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.66be65ca.min.js"></script>
+      <script src="../../assets/javascripts/bundle.3cb411a8.min.js"></script>
       
     
   </body>

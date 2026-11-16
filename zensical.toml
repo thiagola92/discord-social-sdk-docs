@@ -334,6 +334,10 @@ toggle.name = "Switch to light mode"
 #icon = "fontawesome/brands/github"
 #link = "https://github.com/thiagola92/discord-social-sdk"
 
+[[project.extra.social]]
+icon = "fontawesome/brands/discord"
+link = "https://discord.gg/vzpXeA2yyv"
+
 # ----------------------------------------------------------------------------
 # Extensions.
 # ----------------------------------------------------------------------------

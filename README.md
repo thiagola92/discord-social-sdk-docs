@@ -1,6 +1,3 @@
-
-
-
 # Usage
 Install Zensical:  
 ```bash
@@ -11,7 +8,7 @@ uv run zensical
 
 Initiate server:  
 ```bash
-zensical serve
+uv run zensical serve
 ```
 
-Access through: http://localhost:8000  
+Access through: http://localhost:8000
