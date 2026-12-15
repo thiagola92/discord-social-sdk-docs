@@ -41,4 +41,4 @@ For example, when you pass a [`String`](https://docs.godotengine.org/en/stable/c
     └── GDExtension source codes and headers
 ```
 
-From the directories above, only two are edited manually: `demo` and `scripts`.  
+From the directories above, only two are edited manually: `demo` and `scripts`.
